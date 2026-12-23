@@ -56,7 +56,7 @@
 - 已验证环境：Windows 11 + Python 3.11（本地，torch 2.7.1+cu118、numpy 2.4.4、soundfile 0.14.0）；Ubuntu + Python 3.10.12（华为云 ECS，线上服务）。
 - 硬件：CPU 可跑（单次 10 s 约 2–5 秒）；有 CUDA GPU 自动使用；权重加载内存约 1 GB，不要求显存（8 GB 显存可训练）。线上为 CPU 实例。
 - 依赖文件：[`algorithms/dual_encoder_unet_watermark/requirements.txt`](algorithms/dual_encoder_unet_watermark/requirements.txt)（`torch>=2.4`、`numpy>=1.26`、`soundfile>=0.12`、`lameenc>=1.6`）。
-- 权重：不纳入 Git（课程规范禁止提交权重），需下载到 `algorithms/dual_encoder_unet_watermark/checkpoints/`。当前从本组线上服务直接下载；网盘镜像链接：**【待填：百度网盘分享链接，提取码：____】**。
+- 权重：不纳入 Git（课程规范禁止提交权重），需下载到 `algorithms/dual_encoder_unet_watermark/checkpoints/`。当前从本组线上服务直接下载；网盘镜像：百度网盘 https://pan.baidu.com/s/1TZ4a0KVI_-xzdxnfHukmvg 提取码：med7（与线上 `/platform/weights/*` 同一文件，SHA-256 一致）。
 
 ```bash
 # 1) 安装依赖（建议虚拟环境；在 algorithms/dual_encoder_unet_watermark/ 下执行）
