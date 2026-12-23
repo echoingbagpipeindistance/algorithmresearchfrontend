@@ -10,7 +10,7 @@
 | 选题名称 | 基于双编码器 U-Net 与 STFT 的鲁棒音频水印（闭源论文复现） |
 | 成员 | 蒋宇宣（学号 1120241933，GitHub 用户名 `echoingbagpipeindistance`），独立完成复现、训练、评测、服务部署与平台接入全部工作 |
 | 方法 ID | `dual_encoder_unet_watermark` |
-| 本组仓库与提交分支 | https://github.com/echoingbagpipeindistance/algorithm_research_frontend （分支 `submission_dual_encoder_watermark`） |
+| 本组仓库与提交分支 | https://github.com/echoingbagpipeindistance/algorithmresearchfrontend （分支 `submission_dual_encoder_watermark`） |
 
 本方法面向 **48 kHz 音频（10 s，单声道）的内容水印**：在幅度谱的 0–8 kHz 频带内嵌入 100 bit 盲水印（或 20 bit 短音频槽位），水印听不可感知，且不依赖原始音频即可从带水印音频中读回。目标效果是把论文在 25 项攻击 × 3 个数据集上的比特准确率与嵌入音质对齐到论文水平。论文为闭源（无公开代码与权重），本组按论文公开描述从零重建网络、数据管线、训练与评测，并额外做了若干可复现的改进；本平台演示为干净信道下的嵌入与盲读，25 项攻击的鲁棒性为离线评测结果。
 
