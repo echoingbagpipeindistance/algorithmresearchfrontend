@@ -1,4 +1,4 @@
-# 第 __ 组：基于双编码器 U-Net 与 STFT 的鲁棒音频水印
+# 第N053组：基于双编码器 U-Net 与 STFT 的鲁棒音频水印
 
 > 本文件为本组提交分支的根目录说明，重写自平台[小组 README 模板](docs/小组README模板.md)。平台原始说明保留在 [docs/平台原始说明_algorithm_research_frontend.md](docs/平台原始说明_algorithm_research_frontend.md)。
 
@@ -6,7 +6,7 @@
 
 | 信息 | 本组填写 |
 | --- | --- |
-| 组号 | 第 __ 组 |
+| 组号 | 第N053组（单人组） |
 | 选题名称 | 基于双编码器 U-Net 与 STFT 的鲁棒音频水印（闭源论文复现） |
 | 成员 | 蒋宇宣（学号 1120241933，GitHub 用户名 `echoingbagpipeindistance`），独立完成复现、训练、评测、服务部署与平台接入全部工作 |
 | 方法 ID | `dual_encoder_unet_watermark` |
